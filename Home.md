@@ -1,4 +1,4 @@
-<h1><strong>Welcome to the CardGame wiki!</strong></h1>
+<h3><strong>Welcome to the CardGame wiki!</strong></h3>
 
 <strong>Description:</strong>
 
